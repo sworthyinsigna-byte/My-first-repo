@@ -3,11 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="theme-color" content="#f5f6fb">
+    <title>Log in</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <h1>My github page</h1>
-    <p></p>
+    <main class="login-card">
+        <div class="brand-mark" aria-hidden="true">M</div>
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Log in to your account</h1>
+        <p class="subtitle">Enter your details below to continue.</p>
 
+        <form id="login-form">
+            <label for="email">Email address</label>
+            <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+            >
+
+            <label for="password">Password</label>
+            <div class="password-field">
+                <input
+                    id="password"
+                    name="password"
+                    type="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+                <button class="password-toggle" id="password-toggle" type="button" aria-pressed="false">
+                    Show
+                </button>
+            </div>
+
+            <button class="login-button" type="submit">Log in</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+    </main>
 </body>
 </html>
