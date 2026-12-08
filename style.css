@@ -1,161 +1,31 @@
-* {
-    box-sizing: border-box;
-}
-
 body {
-   <p>lorem
-    min-height: 100vh;
+    font-family: Arial, sans-serif;
     margin: 0;
-    display: grid;
-    place-items: center;
-    padding: 24px;
-    background:
-    
-        radial-gradient(ellipse at 12% 10%, rgba(126, 111, 255, 0.13), transparent 34%),
-        #f5f6fb;
-    color: #20243a;
-    <ffooter>created by: CSD class</footer>
- 
-    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-
+    background-color: #f4f4f4;
+    color: #333;
 }
 
-.login-card {
-    width: min(100%, 420px);
+header {
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
     padding: 40px;
-    border: 1px solid #e8e9f1;
-    border-radius: 20px;
-    background: #fff;
-    box-shadow: 0 24px 70px rgba(34, 39, 72, 0.1);
 }
 
-.brand-mark {
-    width: 44px;
-    height: 44px;
-    display: grid;
-    place-items: center;
-    margin-bottom: 32px;
-    border-radius: 14px;
-    background: #6455e8;
-    color: #fff;
-    font-size: 20px;
-    font-weight: 750;
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
 }
 
-.eyebrow {
-    margin: 0 0 9px;
-    color: #6455e8;
-    font-size: 11px;
-    font-weight: 750;
-    letter-spacing: 0.12em;
+h2 {
+    color: #1d3557;
 }
 
-h1 {
-    margin: 0;
-    font-size: clamp(25px, 6vw, 30px);
-    letter-spacing: -0.04em;
-}
-
-.subtitle {
-    margin: 10px 0 28px;
-    color: #777b8d;
-    font-size: 14px;
-    line-height: 1.5;
-}
-
-form {
-    display: grid;
-    gap: 10px;
-}
-
-label {
-    margin-top: 8px;
-    color: #383c50;
-    font-size: 13px;
-    font-weight: 650;
-}
-
-input {
-    width: 100%;
-    min-height: 48px;
-    padding: 0 14px;
-    border: 1px solid #dfe1ea;
-    border-radius: 10px;
-    outline: none;
-    background: #fff;
-    color: #20243a;
-    font: inherit;
-    font-size: 14px;
-    transition: border-color 150ms ease, box-shadow 150ms ease;
-}
-
-input::placeholder {
-    color: #a4a7b5;
-}
-
-input:focus {
-    border-color: #7669ed;
-    box-shadow: 0 0 0 3px rgba(100, 85, 232, 0.14);
-}
-
-.password-field {
-    position: relative;
-}
-
-.password-field input {
-    padding-right: 68px;
-}
-
-.password-toggle {
-    position: absolute;
-    top: 50%;
-    right: 12px;
-    padding: 6px;
-    transform: translateY(-50%);
-    border: 0;
-    background: transparent;
-    color: #6455e8;
-    cursor: pointer;
-    font: inherit;
-    font-size: 12px;
-    font-weight: 700;
-}
-
-.password-toggle:focus-visible,
-.login-button:focus-visible {
-    outline: 3px solid rgba(100, 85, 232, 0.35);
-    outline-offset: 3px;
-}
-
-.login-button {
-    min-height: 49px;
-    margin-top: 14px;
-    border: 0;
-    border-radius: 10px;
-    background: #6455e8;
-    color: #fff;
-    cursor: pointer;
-    font: inherit;
-    font-size: 14px;
-    font-weight: 700;
-    transition: background-color 150ms ease, transform 150ms ease;
-}
-
-.login-button:hover {
-    transform: translateY(-1px);
-    background: #5546d3;
-}
-
-.form-status {
-    min-height: 18px;
-    margin: 2px 0 0;
-    color: #62667a;
-    font-size: 12px;
-    line-height: 1.5;
-}
-
-@media (max-width: 480px) {
-    .login-card {
-        padding: 30px 24px;
-    }
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
 }
